@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ENERGO OS</title>
+
+<link rel="stylesheet" href="/css/app.css">
+
+<style>
+
+.layout{
+    display:flex;
+    flex-direction:column;
+    height:100vh;
+}
+
+.topbar{
+    height:64px;
+    background:#0B1220;
+    color:#FFF;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 20px;
+
+    font-size:22px;
+    font-weight:bold;
+}
+
+.content{
+    flex:1;
+    overflow:auto;
+    padding:20px;
+}
+
+.botao{
+
+    background:#2DBE60;
+
+    color:#FFF;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:14px 22px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<div class="topbar">
+
+<div>ENERGO OS</div>
+
+<div>v2.0</div>
+
+</div>
+
+<div class="content">
+
+<div class="card">
+
+<h2>Nova Arquitetura Firebase</h2>
+
+<p>Esta será a estrutura permanente do ENERGO OS.</p>
+
+<br>
+
+<button class="botao">
+
+Continuar
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="/js/app.js"></script>
+
+</body>
+
+</html>

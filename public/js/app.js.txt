@@ -1,0 +1,22 @@
+// ======================================================
+// ENERGO OS
+// Arquivo principal da aplicação
+// ======================================================
+
+const ENERGO = {
+    versao: "2.0.0",
+    ambiente: "firebase",
+    usuario: null,
+
+    iniciar() {
+        console.log("=================================");
+        console.log("ENERGO OS");
+        console.log("Versão:", this.versao);
+        console.log("Ambiente:", this.ambiente);
+        console.log("=================================");
+    }
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+    ENERGO.iniciar();
+});

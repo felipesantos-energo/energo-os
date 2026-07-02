@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ENERGO OS</title>
+
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-512.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-512.png">
+<link rel="shortcut icon" href="/icon-512.png">
+<link rel="apple-touch-icon" sizes="512x512" href="/icon-512.png">
+
+<link rel="manifest" href="/manifest.json?v=2">
+
+<meta name="theme-color" content="#0B1220">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ENERGO OS">
+
+<style>
+html,
+body{
+  margin:0;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  background:#0B1220;
+}
+
+iframe{
+  border:0;
+  width:100%;
+  height:100%;
+  display:block;
+}
+</style>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", async function () {
+    try {
+      const registrations = await navigator.serviceWorker.getRegistrations();
+
+      for (const registration of registrations) {
+        await registration.unregister();
+      }
+
+      const keys = await caches.keys();
+
+      for (const key of keys) {
+        await caches.delete(key);
+      }
+
+      await navigator.serviceWorker.register("/sw.js?v=2");
+    } catch (erro) {
+      console.error("Erro ao atualizar Service Worker:", erro);
+    }
+  });
+}
+</script>
+
+</head>
+
+<body>
+
+<iframe
+  src="https://script.google.com/a/macros/energo.com.br/s/AKfycby7z4qXxcF-TjKdc_e7wLqbG2ysWBWykQvQVmyfPLqyPBxwG3ZPWJpCBJVYTLtrwmL-/exec"
+  allowfullscreen>
+</iframe>
+
+<script src="/js/app.js"></script>
+
+</body>
+</html>

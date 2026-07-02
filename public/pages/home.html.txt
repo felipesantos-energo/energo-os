@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENERGO OS</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#0B1220;
+    color:#fff;
+}
+
+header{
+    padding:20px;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+main{
+    padding:25px;
+}
+
+.card{
+
+    background:#FFF;
+    color:#111;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    margin-bottom:20px;
+
+}
+
+</style><link rel="stylesheet" href="/css/app.css">
+
+</head>
+
+<body>
+
+<header>
+
+ENERGO OS
+
+</header>
+
+<main>
+
+<div class="card">
+
+<h2>Nova Arquitetura</h2>
+
+<p>O ENERGO OS agora está iniciando sua migração para Firebase.</p>
+
+</div>
+
+</main>
+
+</body>
+
+</html>
